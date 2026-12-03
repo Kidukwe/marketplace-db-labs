@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "version": "PostgreSQL 17.12 on aarch64-apple-darwin24.6.0, compiled by Apple clang version 17.0.0 (clang-1700.0.13.5), 64-bit",
+  "rows": 100000,
+  "repetitions": 5,
+  "warmup": 1,
+  "public_products": "1201",
+  "verification": "Two full runs passed; existing product fields unchanged; SELECT result hashes unchanged across all phases",
+  "settings": [
+    [
+      "enable_seqscan",
+      "on",
+      ""
+    ],
+    [
+      "jit",
+      "on",
+      ""
+    ],
+    [
+      "random_page_cost",
+      "4",
+      ""
+    ],
+    [
+      "seq_page_cost",
+      "1",
+      ""
+    ],
+    [
+      "shared_buffers",
+      "16384",
+      "8kB"
+    ],
+    [
+      "work_mem",
+      "4096",
+      "kB"
+    ]
+  ],
+  "index_sizes": [
+    [
+      "lr6_attributes_gin",
+      "507904"
+    ],
+    [
+      "lr6_category_price",
+      "3186688"
+    ],
+    [
+      "lr6_price_id",
+      "3178496"
+    ],
+    [
+      "products_pkey",
+      "2260992"
+    ]
+  ],
+  "insert_medians": {
+    "plain": 57.095,
+    "indexed": 513.827
+  }
+}
