@@ -1,0 +1,13 @@
+query,phase,median_ms,scans,rows
+catalog,before,4.537,Index Only Scan categories_pkey; Index Scan categories_pkey; Seq Scan ; Index Scan sellers_pkey,250
+catalog,btree,0.079,Index Only Scan categories_pkey; Index Scan categories_pkey; Bitmap Heap Scan ; Bitmap Index Scan lr6_category_price; Index Scan sellers_pkey,250
+catalog,gin,0.078,Index Only Scan categories_pkey; Index Scan categories_pkey; Bitmap Heap Scan ; Bitmap Index Scan lr6_category_price; Index Scan sellers_pkey,250
+jsonb,before,6.794,Seq Scan ,100
+jsonb,btree,6.911,Seq Scan ,100
+jsonb,gin,0.256,Bitmap Heap Scan ; Bitmap Index Scan lr6_attributes_gin,100
+range,before,5.948,Seq Scan ,10
+range,btree,0.007,Index Scan lr6_price_id,10
+range,gin,0.007,Index Scan lr6_price_id,10
+top,before,7.491,Seq Scan ,10
+top,btree,0.004,Index Scan lr6_price_id,10
+top,gin,0.004,Index Scan lr6_price_id,10
