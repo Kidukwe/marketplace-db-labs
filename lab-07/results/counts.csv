@@ -1,0 +1,14 @@
+users,4
+sellers,2
+categories,8
+products,1201
+stock,1201
+carts,2
+cart_items,4
+addresses,2
+orders,1201
+order_items,2401
+payments,901
+reviews,302
+deliveries,601
+product_price_audit,0

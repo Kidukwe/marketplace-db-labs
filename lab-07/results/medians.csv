@@ -1,0 +1,14 @@
+before,catalog,3.948
+btree,catalog,0.094
+gin,catalog,0.092
+before,jsonb,5.574
+btree,jsonb,5.556
+gin,jsonb,0.151
+before,range,5.164
+btree,range,0.008
+gin,range,0.007
+before,top,10.241
+btree,top,0.005
+gin,top,0.005
+indexed,insert,240.363
+plain,insert,31.975
